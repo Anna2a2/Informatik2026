@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Meine Lösungen</title>
+</head>
+<body>
+  <h1>Meine Lösungen</h1>
+  <p>Hier sind meine Bilder:</p>
+
+  <img src="bild1.jpg" width="400">
+  <img src="bild2.jpg" width="400">
+</body>
+</html>
